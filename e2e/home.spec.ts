@@ -118,6 +118,17 @@ for (const file of ["resume-en.pdf", "resume-vi.pdf"]) {
   });
 }
 
+test("links icons that exist", async ({ page, request }) => {
+  const icons = await page
+    .locator('link[rel="icon"], link[rel="apple-touch-icon"]')
+    .evaluateAll((links) => links.map((link) => link.getAttribute("href") ?? ""));
+
+  expect(icons.sort()).toEqual(["/apple-touch-icon.png", "/favicon.ico", "/favicon.svg"]);
+  for (const href of icons) {
+    expect((await request.get(href)).status(), href).toBe(200);
+  }
+});
+
 test("the CV links point at a PDF that exists", async ({ page, request }) => {
   const hrefs = await page
     .locator('a[href$=".pdf"]')
