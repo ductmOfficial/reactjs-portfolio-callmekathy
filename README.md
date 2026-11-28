@@ -24,7 +24,7 @@ src/
   sections/            one component per page section (Hero, Stats, Career, HowIWork, …)
   components/          header, language switch, theme toggle, layout helpers, scroll reveal
   styles/index.css     Tailwind and Sen UI setup, light and dark color tokens
-public/                avatar.webp, resume-en.pdf, resume-vi.pdf, favicon, robots.txt (served as is)
+public/                avatar.webp, resume-en.pdf, resume-vi.pdf, KN favicon (SVG, ICO, Apple touch icon), robots.txt
 scripts/cv/            CV text in both languages and the script that renders the PDFs
 e2e/                   Playwright tests against the production build
 ```
