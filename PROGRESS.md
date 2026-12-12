@@ -29,10 +29,10 @@ adds CI, which first ran on `main` right after it merged); steps 4 and 5 merged 
 | 14  | CV in the site’s fonts and colors                                                                       | #14 | ✅     |
 | 15  | Motion: hero rise, pulsing status dot, count-up stats, career path drawing, link underlines, theme fade | #15 | ✅     |
 | 16  | KN monogram favicon in SVG with a dark variant, plus ICO and Apple touch icon                           | #16 | ✅     |
-| 17  | Confirmed work details on the page and in the CV: release testing, test planning, skills                | #21 | 🔄     |
+| 17  | Confirmed work details on the page and in the CV: release testing, test planning, skills                | #21 | ✅     |
 
-Steps 1 to 14 merged on 2026-11-26, steps 15 and 16 on 2026-11-28. The site is live at
-https://callmekathy.vercel.app.
+Steps 1 to 14 merged on 2026-11-26, steps 15 and 16 on 2026-11-28, step 17 on
+2026-12-12. The site is live at https://callmekathy.vercel.app.
 
 ## Decisions
 
