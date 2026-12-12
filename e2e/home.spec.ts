@@ -74,7 +74,7 @@ test("every section becomes visible when scrolled to", async ({ page }) => {
 
   for (const name of [
     "Career path",
-    "Understand, design, report",
+    "Prepare, test, release",
     "Toolbox",
     "Certifications & education",
     "Let’s talk.",
@@ -85,7 +85,7 @@ test("every section becomes visible when scrolled to", async ({ page }) => {
     page.getByRole("heading", { name: "Vietnam Australia International School" }),
   ).toBeVisible();
   await expect(
-    page.locator("#skills").getByText("Requirements analysis", { exact: true }),
+    page.locator("#skills").getByText("Test analysis & design", { exact: true }),
   ).toBeVisible();
   await expect(
     page.getByRole("heading", { name: "ISTQB Certified Tester Foundation Level" }),
@@ -218,7 +218,7 @@ test.describe("motion", () => {
   test("stats count up to their values and the career path draws in", async ({ page }) => {
     await scrollThroughPage(page);
 
-    await expect(ticker(page)).toHaveText(["2+ yrs", "34/40", "6.5", "8 yrs"]);
+    await expect(ticker(page)).toHaveText(["2+ yrs", "15+", "34/40", "8 yrs"]);
     const draws = page.locator("#experience [data-draw]");
     await expect(draws).toHaveCount(4);
     for (const draw of await draws.all()) {
@@ -230,7 +230,7 @@ test.describe("motion", () => {
     await page.emulateMedia({ reducedMotion: "reduce" });
     await page.reload();
 
-    await expect(ticker(page)).toHaveText(["2+ yrs", "34/40", "6.5", "8 yrs"]);
+    await expect(ticker(page)).toHaveText(["2+ yrs", "15+", "34/40", "8 yrs"]);
     await expect(page.getByRole("heading", { level: 1 })).toHaveCSS("animation-name", "none");
     await expect(page.locator("[data-pulse]")).toHaveCSS("position", "static");
   });

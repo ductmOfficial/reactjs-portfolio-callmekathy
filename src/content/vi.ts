@@ -31,12 +31,12 @@ export const vi: Content = {
     status: "Test Consultant · Netcompany · TP. Hồ Chí Minh",
     tagline: "Mình kiểm thử để phần mềm đáng tin cậy.",
     intro:
-      "Mình chuyển yêu cầu thành test case rõ ràng, bắt lỗi trước khi người dùng gặp phải và giải thích vấn đề bằng lời dễ hiểu cho lập trình viên lẫn khách hàng. Có chứng chỉ ISTQB, tiếng Anh lưu loát.",
+      "Mình lập kế hoạch và thực hiện kiểm thử release cho một nền tảng thương mại điện tử B2B và B2C lớn, từ ghi chú test đầu tiên đến smoke test trên môi trường thật, và giải thích những gì tìm được bằng lời dễ hiểu cho lập trình viên lẫn khách hàng. Có chứng chỉ ISTQB, tiếng Anh lưu loát.",
   },
   stats: [
     { value: "2+ năm", label: "Kiểm thử phần mềm" },
+    { value: "15+", label: "Release đã kiểm thử" },
     { value: "34/40", label: "ISTQB Foundation" },
-    { value: "6.5", label: "IELTS" },
     { value: "8 năm", label: "Giáo dục tiếng Anh" },
   ],
   career: {
@@ -68,10 +68,8 @@ export const vi: Content = {
         role: "Manual Test Specialist",
         place: "TP. Hồ Chí Minh, tại văn phòng",
         status: "passed",
-        summary: {
-          text: "Kiểm thử chức năng và hồi quy ứng dụng web trong nhóm Scrum; quản lý lỗi trên Jira; kiểm tra API bằng Postman.",
-          toConfirm: true,
-        },
+        summary:
+          "Kiểm thử release cho một nền tảng thương mại điện tử B2B và B2C ở Bắc Âu: thanh toán, trang sản phẩm, đơn hàng, hoá đơn và đổi trả, kết nối với ERP, CRM, hệ thống bán hàng tại cửa hàng và máy quét.",
       },
       {
         period: "01/2025 – nay",
@@ -79,39 +77,28 @@ export const vi: Content = {
         role: "Test Consultant",
         place: "Việt Nam, hybrid",
         status: "running",
-        summary: {
-          text: "Phân tích yêu cầu, thiết kế test, kiểm thử chức năng, hồi quy và API cho khách hàng châu Âu.",
-          toConfirm: true,
-        },
+        summary:
+          "Test strategy, test plan và quy trình kiểm thử release cho cùng nền tảng; lên kế hoạch chuyển khoảng 3.000 test case khi hệ thống tách thành microservice; ước lượng và chia work package cho nhóm chín tester.",
       },
     ],
     note: "Song song, dạy kèm tiếng Anh 1 kèm 1 từ 2016 đến 2024.",
   },
   howIWork: {
     kicker: "Cách mình làm",
-    title: "Hiểu, thiết kế, báo cáo",
-    aside: "Mục tiêu tiếp theo: Senior Tester, đi sâu vào phân tích yêu cầu và thiết kế kiểm thử.",
+    title: "Chuẩn bị, thực thi, phát hành",
+    aside: "Mục tiêu tiếp theo: Senior Tester, rèn thêm kỹ năng phân tích yêu cầu.",
     steps: [
       {
-        title: "Hiểu",
-        text: {
-          text: "Đọc yêu cầu và user story, đặt các câu hỏi còn mở trước khi bắt đầu phát triển.",
-          toConfirm: true,
-        },
+        title: "Chuẩn bị",
+        text: "Với mỗi release, mình lập danh sách case, đọc từng case, viết test note, hỏi lập trình viên chỗ chưa rõ, rồi gắn test case có sẵn hoặc viết test case mới.",
       },
       {
-        title: "Thiết kế",
-        text: {
-          text: "Chuyển thành test case bằng các kỹ thuật như giá trị biên và bảng quyết định, bao phủ những trường hợp quan trọng.",
-          toConfirm: true,
-        },
+        title: "Thực thi",
+        text: "Mình test ngay khi case sẵn sàng cho kiểm thử nội bộ. Đạt thì chuyển sang business test, lỗi thì trả về bug fixing kèm mô tả lỗi rõ ràng trên Jira.",
       },
       {
-        title: "Báo cáo",
-        text: {
-          text: "Ghi nhận lỗi rõ ràng, tái hiện được và trình bày tình trạng kiểm thử cho lập trình viên lẫn khách hàng bằng tiếng Anh.",
-          toConfirm: true,
-        },
+        title: "Phát hành",
+        text: "Sau code freeze, khoảng ba ngày sanity test, rồi smoke test trên hai môi trường beta và môi trường thật.",
       },
     ],
   },
@@ -122,16 +109,21 @@ export const vi: Content = {
       {
         label: "Kiểm thử",
         items: [
-          "Phân tích yêu cầu",
-          "Thiết kế test",
-          "Kiểm thử chức năng",
-          "Kiểm thử hồi quy",
-          "Kiểm thử API",
+          "Test strategy & kế hoạch test",
+          "Phân tích & thiết kế test",
+          "Regression, sanity & smoke",
+          "Kiểm thử khám phá",
+          "Kiểm thử tích hợp (ERP, CRM, POS)",
+          "Kiểm thử negative",
+          "Đa trình duyệt & responsive",
+          "Kiểm thử AI agent",
           "Báo cáo lỗi",
-          "Hỗ trợ UAT",
         ],
       },
-      { label: "Công cụ", items: ["Jira", "Postman", "SQL", "Figma", "ChatGPT"] },
+      {
+        label: "Công cụ",
+        items: ["Jira", "Confluence", "Excel", "Công cụ quản lý test", "Trợ lý AI"],
+      },
       {
         label: "Ngôn ngữ",
         items: ["Tiếng Anh · IELTS 6.5", "Tiếng Việt · bản ngữ", "Giao tiếp với khách hàng"],
