@@ -11,15 +11,12 @@ export const shared = {
   website: "callmekathy.vercel.app",
 };
 
-/** @param {string} text @returns {Line} */
-const unconfirmed = (text) => ({ text, toConfirm: true });
-
 export const cv = {
   en: {
     file: "resume-en.pdf",
     lang: "en",
     name: "Khue Nguyen",
-    title: "Test Consultant · Manual & API Testing",
+    title: "Test Consultant · Test Planning & Release Testing",
     toConfirm: "[to confirm]",
     headings: {
       summary: "Summary",
@@ -28,7 +25,7 @@ export const cv = {
       certifications: "Certifications & Education",
     },
     summary:
-      "Test Consultant at Netcompany with over two years in software testing, ISTQB Foundation certified. I turn requirements into clear, well-structured test cases, find the gaps early, and explain issues plainly to developers and clients. Fluent English (IELTS 6.5) from eight years in international schools makes client-facing work a strength. Next goal: Senior Tester, going deeper into requirements analysis and test design.",
+      "Test Consultant at Netcompany with over two years on a large B2B and B2C e-commerce platform, ISTQB Foundation certified. I write test strategies and plans, design and run release, regression and integration tests, and keep the test process documented for the team. My strengths: careful test design, clear defect logs and test reports, and easy communication in English (IELTS 6.5) with developers and clients. Next goal: Senior Tester, with stronger requirements analysis.",
     experience: [
       {
         company: "Netcompany",
@@ -36,17 +33,11 @@ export const cv = {
         period: "Jan 2025 – Present",
         place: "Vietnam, hybrid",
         bullets: [
-          unconfirmed(
-            "Analyse user stories and acceptance criteria with business analysts and clarify open questions before development starts",
-          ),
-          unconfirmed(
-            "Design test scenarios and test cases using equivalence partitioning, boundary values and decision tables",
-          ),
-          unconfirmed("Run functional, regression and API tests (Postman) and check data with SQL"),
-          unconfirmed(
-            "Report and track defects in Jira, and present test status to European clients in English",
-          ),
-          unconfirmed("Support clients during user acceptance testing"),
+          "Write test strategies, test plans and the release test process on Confluence, plus onboarding guides that hand the release test process to new testers",
+          "Plan the move of about 3,000 test cases from Jira to the test management tool, organised by domain and sub-domain as the platform splits into microservices",
+          "Estimate the work, split it into work packages and assign them across a team of nine testers",
+          "Review about 600 regression test cases across 20+ components in one iteration, and follow up with developers and business analysts for test design",
+          "Clarify requirements directly with the client and developers, and test an internal AI agent that drafts cases from project data",
         ],
       },
       {
@@ -55,14 +46,9 @@ export const cv = {
         period: "Jun 2024 – Dec 2024",
         place: "Ho Chi Minh City, on-site",
         bullets: [
-          unconfirmed(
-            "Executed functional and regression test cases for web applications in Scrum teams",
-          ),
-          unconfirmed("Logged clear, reproducible defects in Jira and verified fixes"),
-          unconfirmed(
-            "Tested REST APIs with Postman and verified results in the database with SQL",
-          ),
-          unconfirmed("Took part in sprint planning, refinement and review meetings"),
+          "Release testing for a Nordic B2B and B2C e-commerce platform in Scrum, with monthly releases: checkout, product pages, orders, delivery, invoices, returns, user management and login",
+          "Integration testing with ERP, CRM, point of sale and scanners; regression, exploratory, negative, cross-browser and responsive testing",
+          "Sanity testing after code freeze, then smoke tests on two beta environments and production; defects logged in Jira for release coordination",
         ],
       },
       {
@@ -80,17 +66,10 @@ export const cv = {
       {
         label: "Testing",
         items: [
-          "Requirements analysis, test design techniques, functional and regression testing, API testing, defect reporting, UAT support",
-          unconfirmed("Exploratory testing"),
+          "Test strategy and planning, test analysis and design, regression, sanity and smoke testing, exploratory and negative testing, integration testing (ERP, CRM, POS), cross-browser and responsive testing, testing AI agents, defect reporting",
         ],
       },
-      {
-        label: "Tools",
-        items: [
-          "Jira, Postman, SQL, Figma, ChatGPT",
-          unconfirmed("Confluence, Azure DevOps, TestRail or others in use"),
-        ],
-      },
+      { label: "Tools", items: ["Jira, Confluence, Excel, test management tools, AI assistants"] },
       { label: "Languages", items: ["English (IELTS 6.5), Vietnamese (native)"] },
     ],
     certifications: [
@@ -107,7 +86,7 @@ export const cv = {
     file: "resume-vi.pdf",
     lang: "vi",
     name: "Nguyễn Khuê",
-    title: "Test Consultant · Kiểm thử thủ công & API",
+    title: "Test Consultant · Lập kế hoạch & kiểm thử release",
     toConfirm: "[cần xác nhận]",
     headings: {
       summary: "Giới thiệu",
@@ -116,7 +95,7 @@ export const cv = {
       certifications: "Chứng chỉ & Học vấn",
     },
     summary:
-      "Test Consultant tại Netcompany với hơn hai năm kinh nghiệm kiểm thử phần mềm, có chứng chỉ ISTQB Foundation. Tôi chuyển yêu cầu thành các test case rõ ràng, có cấu trúc, phát hiện thiếu sót từ sớm và trình bày vấn đề dễ hiểu cho lập trình viên lẫn khách hàng. Tiếng Anh lưu loát (IELTS 6.5) sau tám năm làm việc ở trường quốc tế là thế mạnh khi làm việc trực tiếp với khách hàng. Mục tiêu tiếp theo: Senior Tester, đi sâu vào phân tích yêu cầu và thiết kế kiểm thử.",
+      "Test Consultant tại Netcompany với hơn hai năm làm việc trên một nền tảng thương mại điện tử B2B và B2C lớn, có chứng chỉ ISTQB Foundation. Tôi viết test strategy và test plan, thiết kế và thực hiện kiểm thử release, hồi quy và tích hợp, đồng thời ghi lại quy trình kiểm thử cho cả nhóm. Điểm mạnh: thiết kế test cẩn thận, ghi lỗi và báo cáo kiểm thử rõ ràng, giao tiếp tiếng Anh tốt (IELTS 6.5) với lập trình viên lẫn khách hàng. Mục tiêu tiếp theo: Senior Tester, vững hơn về phân tích yêu cầu.",
     experience: [
       {
         company: "Netcompany",
@@ -124,17 +103,11 @@ export const cv = {
         period: "01/2025 – nay",
         place: "Việt Nam, hybrid",
         bullets: [
-          unconfirmed(
-            "Phân tích user story và tiêu chí chấp nhận cùng BA, làm rõ các điểm còn mở trước khi phát triển",
-          ),
-          unconfirmed(
-            "Thiết kế kịch bản và test case bằng phân vùng tương đương, giá trị biên và bảng quyết định",
-          ),
-          unconfirmed("Kiểm thử chức năng, hồi quy và API (Postman), kiểm tra dữ liệu bằng SQL"),
-          unconfirmed(
-            "Báo cáo và theo dõi lỗi trên Jira, trình bày tình trạng kiểm thử cho khách hàng châu Âu bằng tiếng Anh",
-          ),
-          unconfirmed("Hỗ trợ khách hàng trong giai đoạn kiểm thử chấp nhận (UAT)"),
+          "Viết test strategy, test plan và quy trình kiểm thử release trên Confluence, cùng tài liệu onboarding để bàn giao quy trình cho người mới",
+          "Lên kế hoạch chuyển khoảng 3.000 test case từ Jira sang công cụ quản lý test, sắp xếp theo domain và sub-domain khi nền tảng tách thành microservice",
+          "Ước lượng công việc, chia work package và phân công cho nhóm chín tester",
+          "Rà soát khoảng 600 test case hồi quy trên hơn 20 component trong một iteration, phối hợp với lập trình viên và BA để thiết kế test",
+          "Làm rõ yêu cầu trực tiếp với khách hàng và lập trình viên; kiểm thử một AI agent nội bộ soạn case từ dữ liệu dự án",
         ],
       },
       {
@@ -143,10 +116,9 @@ export const cv = {
         period: "06/2024 – 12/2024",
         place: "TP. Hồ Chí Minh, tại văn phòng",
         bullets: [
-          unconfirmed("Thực thi test case chức năng và hồi quy cho ứng dụng web trong nhóm Scrum"),
-          unconfirmed("Ghi nhận lỗi rõ ràng, tái hiện được trên Jira và kiểm tra lại sau khi sửa"),
-          unconfirmed("Kiểm thử REST API bằng Postman và đối chiếu dữ liệu bằng SQL"),
-          unconfirmed("Tham gia sprint planning, refinement và review"),
+          "Kiểm thử release cho một nền tảng thương mại điện tử B2B và B2C ở Bắc Âu theo Scrum, mỗi tháng một release: thanh toán, trang sản phẩm, đơn hàng, giao hàng, hoá đơn, đổi trả, quản lý người dùng và đăng nhập",
+          "Kiểm thử tích hợp với ERP, CRM, hệ thống bán hàng tại cửa hàng và máy quét; kiểm thử hồi quy, khám phá, negative, đa trình duyệt và responsive",
+          "Sanity test sau code freeze, rồi smoke test trên hai môi trường beta và môi trường thật; ghi lỗi trên Jira cho nhóm điều phối release",
         ],
       },
       {
@@ -164,17 +136,10 @@ export const cv = {
       {
         label: "Kiểm thử",
         items: [
-          "Phân tích yêu cầu, kỹ thuật thiết kế test, kiểm thử chức năng và hồi quy, kiểm thử API, báo cáo lỗi, hỗ trợ UAT",
-          unconfirmed("Kiểm thử khám phá"),
+          "Test strategy và kế hoạch test, phân tích và thiết kế test, kiểm thử hồi quy, sanity và smoke, kiểm thử khám phá và negative, kiểm thử tích hợp (ERP, CRM, POS), đa trình duyệt và responsive, kiểm thử AI agent, báo cáo lỗi",
         ],
       },
-      {
-        label: "Công cụ",
-        items: [
-          "Jira, Postman, SQL, Figma, ChatGPT",
-          unconfirmed("Confluence, Azure DevOps, TestRail hoặc công cụ khác"),
-        ],
-      },
+      { label: "Công cụ", items: ["Jira, Confluence, Excel, công cụ quản lý test, trợ lý AI"] },
       { label: "Ngôn ngữ", items: ["Tiếng Anh (IELTS 6.5), Tiếng Việt (bản ngữ)"] },
     ],
     certifications: [

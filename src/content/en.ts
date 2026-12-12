@@ -31,12 +31,12 @@ export const en: Content = {
     status: "Test Consultant · Netcompany · Ho Chi Minh City",
     tagline: "I test software so people can trust it.",
     intro:
-      "I turn requirements into clear test cases, catch problems before users do, and explain them in plain words to developers and clients. ISTQB certified, fluent in English.",
+      "I plan and run release testing for a large B2B and B2C e-commerce platform, from the first test note to the smoke test in production, and explain what I find in plain words to developers and clients. ISTQB certified, fluent in English.",
   },
   stats: [
     { value: "2+ yrs", label: "Software testing" },
+    { value: "15+", label: "Releases tested" },
     { value: "34/40", label: "ISTQB Foundation" },
-    { value: "6.5", label: "IELTS" },
     { value: "8 yrs", label: "English education" },
   ],
   career: {
@@ -68,10 +68,8 @@ export const en: Content = {
         role: "Manual Test Specialist",
         place: "Ho Chi Minh City, on-site",
         status: "passed",
-        summary: {
-          text: "Functional and regression testing of web applications in Scrum teams; defects in Jira; API checks with Postman.",
-          toConfirm: true,
-        },
+        summary:
+          "Release testing for a Nordic B2B and B2C e-commerce platform: checkout, product pages, orders, invoices and returns, connected to ERP, CRM, point of sale and scanners.",
       },
       {
         period: "Jan 2025 – Present",
@@ -79,39 +77,28 @@ export const en: Content = {
         role: "Test Consultant",
         place: "Vietnam, hybrid",
         status: "running",
-        summary: {
-          text: "Requirements analysis, test design, functional, regression and API testing for European clients.",
-          toConfirm: true,
-        },
+        summary:
+          "Test strategy, test plans and the release test process for the same platform; planning the move of about 3,000 test cases as it splits into microservices; estimates and work packages for a team of nine testers.",
       },
     ],
     note: "Alongside, private one-to-one English tutoring from 2016 to 2024.",
   },
   howIWork: {
     kicker: "How I work",
-    title: "Understand, design, report",
-    aside: "Working towards Senior Tester, with deeper requirements analysis and test design.",
+    title: "Prepare, test, release",
+    aside: "Working towards Senior Tester, sharpening requirements analysis.",
     steps: [
       {
-        title: "Understand",
-        text: {
-          text: "Read the requirements and user stories, and ask the open questions before development starts.",
-          toConfirm: true,
-        },
+        title: "Prepare",
+        text: "For each release I list the cases, read every one, write test notes, ask developers what is unclear, then link existing test cases or write new ones.",
       },
       {
-        title: "Design",
-        text: {
-          text: "Turn them into test cases with techniques such as boundary values and decision tables, covering the cases that matter.",
-          toConfirm: true,
-        },
+        title: "Test",
+        text: "I pick up a case as soon as it is ready for internal testing. A pass moves on to business test; a failure goes back to bug fixing with a clear defect in Jira.",
       },
       {
-        title: "Report",
-        text: {
-          text: "Log clear, reproducible defects and explain the test status to developers and clients in English.",
-          toConfirm: true,
-        },
+        title: "Release",
+        text: "After code freeze, about three days of sanity testing, then smoke tests on two beta environments and in production.",
       },
     ],
   },
@@ -122,16 +109,21 @@ export const en: Content = {
       {
         label: "Testing",
         items: [
-          "Requirements analysis",
-          "Test design",
-          "Functional testing",
-          "Regression testing",
-          "API testing",
+          "Test strategy & planning",
+          "Test analysis & design",
+          "Regression, sanity & smoke",
+          "Exploratory testing",
+          "Integration testing (ERP, CRM, POS)",
+          "Negative testing",
+          "Cross-browser & responsive",
+          "Testing AI agents",
           "Defect reporting",
-          "UAT support",
         ],
       },
-      { label: "Tools", items: ["Jira", "Postman", "SQL", "Figma", "ChatGPT"] },
+      {
+        label: "Tools",
+        items: ["Jira", "Confluence", "Excel", "Test management tools", "AI assistants"],
+      },
       {
         label: "Languages",
         items: ["English · IELTS 6.5", "Vietnamese · native", "Client communication"],
